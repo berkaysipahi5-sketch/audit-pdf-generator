@@ -1,0 +1,86 @@
+{
+  "brand": {
+    "primary": "#2563EB",
+    "dark": "#0D1B2A",
+    "footer_text": "audit-pdf-generator · Example Agency · 2026"
+  },
+  "customer": {
+    "slug": "example-cafe",
+    "legal_name": "Example Cafe & Bistro",
+    "sector": "Specialty Coffee & Patisserie",
+    "domain": "example-cafe.com",
+    "report_date": "23 May 2026"
+  },
+  "findings": {
+    "critical": [
+      "Mevcut web siteniz arama motorlarında görünmüyor (title etiketi, meta description ve h1 başlığı yok)",
+      "Mobil cihazlardan rezervasyon almak çok zor (online form yok, WhatsApp butonu yok)",
+      "Menü dijital ortamda erişilemez, sadece PDF olarak indirilebiliyor"
+    ],
+    "opportunity": "Modern web sitesi + GBP + dijital menü = bölgede 'cafe' aramalarında öncelikli görünürlük"
+  },
+  "site_analysis": [
+    { "standard": "<title> etiketi", "current_status": "missing", "current_text": "Yok" },
+    { "standard": "Meta description", "current_status": "missing", "current_text": "Yok" },
+    { "standard": "<h1> başlık", "current_status": "missing", "current_text": "Yok" },
+    { "standard": "Rezervasyon formu", "current_status": "missing", "current_text": "Yok" },
+    { "standard": "WhatsApp butonu", "current_status": "missing", "current_text": "Yok" },
+    { "standard": "Online menü (HTML)", "current_status": "missing", "current_text": "Sadece PDF indir" },
+    { "standard": "Schema.org Restaurant markup", "current_status": "missing", "current_text": "Yok" },
+    { "standard": "Copyright güncelliği", "current_status": "warning", "current_text": "\"2021\" (5 yıl güncellenmemiş)" },
+    { "standard": "Mobile-first responsive", "current_status": "warning", "current_text": "Eski stil" }
+  ],
+  "site_analysis_footer": "Bu durum 2026 web standartlarının 5 yıl gerisindedir.",
+  "gbp": {
+    "summary": "Bölgede 'cafe' veya 'specialty coffee' aramalarında işletmeniz Google Maps sonuçlarında öne çıkmıyor.",
+    "actions": [
+      "Google Business Profile listesi güncellenmesi",
+      "Hizmet kategorisi: \"Cafe\" + \"Coffee Shop\" + \"Patisserie\"",
+      "12+ yüksek kalite fotoğraf (mekan, kahve, tatlı, ekip)",
+      "Mevcut müşterilerden 8 organik yorum talebi"
+    ]
+  },
+  "competitors": {
+    "headers": ["Boyut", "Cafe A", "Cafe B", "Example Cafe"],
+    "rows": [
+      { "dimension": "Modern web sitesi", "values": ["✓", "✓", "✗"] },
+      { "dimension": "Online menü (HTML)", "values": ["✓", "✓", "✗"] },
+      { "dimension": "WhatsApp rezervasyon", "values": ["✓", "✓", "✗"] },
+      { "dimension": "Instagram aktif (haftalık)", "values": ["✓", "⚠ aylık", "✓"] },
+      { "dimension": "Google yorum sayısı", "values": ["340+", "180+", "85"] }
+    ],
+    "critical_note": "Cafe A modern dijital varlığıyla aynı bölgede ay başına 40+ yeni müşteri çekiyor — sizin segmentinizin bir kısmını alıyor olabilir."
+  },
+  "action_plan": [
+    { "number": 1, "title": "Modern web sitesi", "duration": "5-7 gün", "details": "mobile-first, rezervasyon formu, WhatsApp entegre" },
+    { "number": 2, "title": "Dijital menü (HTML + QR)", "duration": "2 gün", "details": "kategori filtreli, foto destekli, alerjen ikonları" },
+    { "number": 3, "title": "Google Business Profile optimize", "duration": "3 gün", "details": "12 fotoğraf, kategori, yorum kampanyası" },
+    { "number": 4, "title": "Instagram düzenli post takvimi", "duration": "1 hafta kurulum", "details": "haftalık 3 post + günlük story" },
+    { "number": 5, "title": "3 ay içerik retainer", "duration": "", "details": "haftalık GBP post + aylık blog + sosyal medya" }
+  ],
+  "recommendation": {
+    "headline": "Örnek Öneri: Premium Cafe Paketi",
+    "pitch": "Bu rapor ücretsiz bir audit örneğidir. Gerçek bir müşteri ilişkisinde aşağıdaki paket önerilir.",
+    "package_name": "Pro paket kapsamı",
+    "package_items": [
+      "Mobile-first modern web sitesi (5-7 sayfa)",
+      "Dijital menü sistemi (kategori + QR + alerjen)",
+      "GBP optimize + 12 fotoğraf",
+      "3 ay içerik retainer (4 blog + 12 sosyal medya/ay)",
+      "Rezervasyon formu (Supabase backend)"
+    ],
+    "exchange_label": "Karşılığında",
+    "exchange_text": "Pilot vitrin müşterisi olarak Instagram paylaşımı + LinkedIn referansı",
+    "process": "Süreç: 7-10 günde canlı"
+  },
+  "contact": {
+    "heading": "Bir Sonraki Adım: 30 Dakika Görüşelim",
+    "intro": "Bu örnek rapor üzerinde detaylı konuşmak için 30 dakikalık bir görüşme planlayalım.",
+    "name": "Adınız Soyadınız",
+    "title": "Agency Owner",
+    "whatsapp": "+90 5XX XXX XX XX",
+    "email": "you@your-domain.com",
+    "web": "your-domain.com",
+    "cta": "Bu hafta müsait olduğunuz bir gün/saat söyleyin, ben planlayayım."
+  }
+}

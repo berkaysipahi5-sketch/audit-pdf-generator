@@ -1,0 +1,27 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# matplotlib cache
+matplotlib-cache/
+.matplotlib/
+
+# Outputs (let users keep theirs, repo ships only the example input)
+*.pdf
+!docs/sample-*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Temporary: workflow add edilmiyor cunku gh OAuth scope eksik
+# Berkay 'gh auth refresh -s workflow' yapinca asagidaki satir silinir + dosya tekrar commit edilir
+.github/workflows/test.yml
+
